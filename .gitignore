@@ -1,0 +1,20 @@
+# Environment variables
+.env
+
+# Google API credentials and tokens
+credentials.json
+token.json
+
+# Browser session cookies
+cookies.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Audio files
+*.wav
+*.txt
+
+# VSCode settings
+.vscode/
